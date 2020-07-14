@@ -7,7 +7,7 @@ What if instead, you could just cast a long array to a byte one, C style?
 
 `UnsafeUtil#upcastArray` and `UnsafeUtil#downcastArray` are your friends.
 
-keep in mind this uses whatever the system's native endian order is, so keep that in mind.
+keep in mind this uses whatever the system's native endian order is..
 
 Klass
 ---
