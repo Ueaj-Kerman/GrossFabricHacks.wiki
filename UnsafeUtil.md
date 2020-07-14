@@ -20,4 +20,5 @@ Array Casting
 Unsafe Casting
 ---
 As the Object stores it's class pointer on it, you can also change it, effectively casting any object to any other type, even if the object wasn't originally that type. Keep in mind this doesn't magically convert anything, all the data in the object is preserved. This is used by GrossFabricHacks in conjunction with runtime class generation to create a class that extends MixinTransformer, and then use Unsafe casting to convert the global instance to one that is an instance of our generated class. (this needed b/c the methods are package private, and we don't want to depend on Knot)
+`UnsafeUtil#unsafeCast`
 
